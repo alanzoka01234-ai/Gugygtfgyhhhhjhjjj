@@ -1,0 +1,50 @@
+HTTrack3.49-2+htsswf+htsjava launched on Thu, 29 Jan 2026 09:42:00 at https://neal.fun +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "pt_BR, en, *" https://neal.fun -O1 "D:\New Folder 4\ttttttt" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+09:43:01	Error: 	"Forbidden" (403) at link https://neal.fun/size-of-life/ (from https://neal.fun/)
+09:43:07	Error: 	"Forbidden" (403) at link https://neal.fun/not-a-robot/ (from https://neal.fun/)
+09:43:07	Error: 	"Forbidden" (403) at link https://neal.fun/internet-roadtrip/ (from https://neal.fun/)
+09:43:10	Error: 	"Forbidden" (403) at link https://neal.fun/stimulation-clicker/ (from https://neal.fun/)
+09:43:12	Error: 	"Forbidden" (403) at link https://neal.fun/infinite-craft/ (from https://neal.fun/)
+09:43:12	Error: 	"Forbidden" (403) at link https://neal.fun/internet-artifacts/ (from https://neal.fun/)
+09:43:13	Error: 	"Forbidden" (403) at link https://neal.fun/password-game/ (from https://neal.fun/)
+09:43:13	Error: 	"Forbidden" (403) at link https://neal.fun/space-elevator/ (from https://neal.fun/)
+09:43:15	Error: 	"Forbidden" (403) at link https://neal.fun/asteroid-launcher/ (from https://neal.fun/)
+09:43:17	Error: 	"Forbidden" (403) at link https://neal.fun/perfect-circle/ (from https://neal.fun/)
+09:43:18	Error: 	"Forbidden" (403) at link https://neal.fun/wonders-of-street-view/ (from https://neal.fun/)
+09:43:20	Error: 	"Forbidden" (403) at link https://neal.fun/days-since-incident/ (from https://neal.fun/)
+09:43:20	Error: 	"Forbidden" (403) at link https://neal.fun/design-the-next-iphone/ (from https://neal.fun/)
+09:43:22	Error: 	"Forbidden" (403) at link https://neal.fun/absurd-trolley-problems/ (from https://neal.fun/)
+09:43:23	Error: 	"Forbidden" (403) at link https://neal.fun/earth-reviews/ (from https://neal.fun/)
+09:43:24	Error: 	"Forbidden" (403) at link https://neal.fun/lets-settle-this/ (from https://neal.fun/)
+09:43:25	Error: 	"Forbidden" (403) at link https://neal.fun/ambient-chaos/ (from https://neal.fun/)
+09:43:26	Error: 	"Forbidden" (403) at link https://neal.fun/rocks/ (from https://neal.fun/)
+09:43:29	Error: 	"Forbidden" (403) at link https://neal.fun/sell-sell-sell/ (from https://neal.fun/)
+09:43:30	Error: 	"Forbidden" (403) at link https://neal.fun/universe-forecast/ (from https://neal.fun/)
+09:43:31	Error: 	"Forbidden" (403) at link https://neal.fun/auction-game/ (from https://neal.fun/)
+09:43:32	Error: 	"Forbidden" (403) at link https://neal.fun/printing-money/ (from https://neal.fun/)
+09:43:33	Error: 	"Forbidden" (403) at link https://neal.fun/life-stats/ (from https://neal.fun/)
+09:43:34	Error: 	"Forbidden" (403) at link https://neal.fun/deep-sea/ (from https://neal.fun/)
+09:43:35	Error: 	"Forbidden" (403) at link https://neal.fun/size-of-space/ (from https://neal.fun/)
+09:43:36	Error: 	"Forbidden" (403) at link https://neal.fun/share-this-page/ (from https://neal.fun/)
+09:43:37	Error: 	"Forbidden" (403) at link https://neal.fun/dark-patterns/ (from https://neal.fun/)
+09:43:37	Error: 	"Forbidden" (403) at link https://neal.fun/who-was-alive/ (from https://neal.fun/)
+09:43:38	Error: 	"Forbidden" (403) at link https://neal.fun/where-does-the-day-go/ (from https://neal.fun/)
+09:43:38	Error: 	"Forbidden" (403) at link https://neal.fun/life-checklist/ (from https://neal.fun/)
+09:43:39	Error: 	"Forbidden" (403) at link https://neal.fun/speed/ (from https://neal.fun/)
+09:43:39	Error: 	"Forbidden" (403) at link https://neal.fun/paper/ (from https://neal.fun/)
+09:43:40	Error: 	"Forbidden" (403) at link https://neal.fun/logos-from-memory/ (from https://neal.fun/)
+09:43:41	Error: 	"Forbidden" (403) at link https://neal.fun/progress/ (from https://neal.fun/)
+09:43:41	Error: 	"Forbidden" (403) at link https://neal.fun/spend/ (from https://neal.fun/)
+09:43:43	Error: 	"Forbidden" (403) at link https://neal.fun/baby-map/ (from https://neal.fun/)
+09:43:45	Error: 	"Forbidden" (403) at link https://neal.fun/support/ (from https://neal.fun/)
+09:43:45	Error: 	"Not Found" (404) at link https://neal.fun/cdn-cgi/l/email-protection (from https://neal.fun/)
+09:43:45	Error: 	"Forbidden" (403) at link https://neal.fun/privacy-policy/ (from https://neal.fun/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 minutes 45 seconds : 97 links scanned, 57 files written (3204819 bytes overall) [2129299 bytes received at 20279 bytes/sec], 3189450 bytes transferred using HTTP compression in 92 files, ratio 54%, 2.3 requests per connection
+(39 errors, 0 warnings, 0 messages)
